@@ -1,0 +1,11 @@
+SCRIPT:Briefing///MSNSTR:RDS:PR:Briefing
+SCRIPT:Briefing_Detail///MSNSTR:RDS:PR:Briefing_Detail
+SCRIPT:Battle Control Established///MSNSTR:RDS:PR:BattleControlEstablished
+SCRIPT:Intro1///MSNSTR:RDS:PR:Intro1
+SCRIPT:Psychic Sensor///MSNSTR:RDS:PR:PsychicSensor
+SCRIPT:Cobra Rocket Hint///MSNSTR:RDS:PR:CobraRocketHint
+SCRIPT:Kane Kirovs///MSNSTR:RDS:PR:KaneKirovs
+SCRIPT:Objective///MSNSTR:RDS:PR:Objective
+SCRIPT:Udo///MSNSTR:RDS:PR:Udo
+SCRIPT:Win///MSNSTR:RDS:PR:Win
+SCRIPT:Lose///MSNSTR:RDS:PR:Lose
