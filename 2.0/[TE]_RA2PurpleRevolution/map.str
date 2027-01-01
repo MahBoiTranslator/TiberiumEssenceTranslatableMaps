@@ -122,6 +122,3 @@ MSNSTR:RDS:PR:Desc:Invulnrability
     "Vehicles and structures cannot be harmed for 30 seconds"
 END
 
-MSNSTR:RDS:PR:CobraRocketHint
-    "Hint: SAM sites can shoot down rockets from Corba artillery."
-END
