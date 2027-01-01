@@ -1,0 +1,127 @@
+MSNSTR:RDS:PR:Briefing
+    "Purple Revolution"
+END
+
+MSNSTR:RDS:PR:Briefing_Detail
+    "In a desperate attempt to flee the combined might of Allied and Soviet forces, Yuri activates the secret time machine Einstein was forced to build for him during the doctor's imprisonment in Egypt. The sands of time begin to twirl as the Allies mistakenly capture his perfect clone, making his escape a reality. However, Einstein did more than just make this machine travel through time... \n \n Yuri: What is that? Who is there? \nSoldier: Halt! In the name of Kane, reveal yourself! \nYuri: Comrade Kane? This might amuse me... look deeply into my eyes... \n \nObjective: Destroy Temple Prime, where Kane is cowering."
+END
+
+MSNSTR:RDS:PR:BattleControlEstablished
+    "****BATTLE CONTROL ONLINE****"
+END
+
+MSNSTR:RDS:PR:Intro1
+    "Yuri: So, Comrade Kane and the Brotherhood overthrew Stalin."
+END
+
+MSNSTR:RDS:PR:PsychicSensor
+    "Yuri: My Psychic Sensor will discover Kane's forces before they even try to attack me."
+END
+
+MSNSTR:RDS:PR:CobraRocketHint
+    "Hint: SAM sites can shoot down rockets from Corba artillery."
+END
+
+MSNSTR:RDS:PR:KaneKirovs
+    "WARNING: Enemy air armada detected!"
+END
+
+MSNSTR:RDS:PR:Objective
+    "Objective: Destroy Temple Prime, where Kane is cowering."
+END
+
+MSNSTR:RDS:PR:Udo
+    "Udo Kier \n14/10/44 - 23/11/25 \nThe one true Yuri"
+END
+
+MSNSTR:RDS:PR:Win
+    "MISSION ACCOMPLISHED"
+END
+
+MSNSTR:RDS:PR:Lose
+    "MISSION FAILED"
+END
+
+MSNSTR:RDS:PR:Name:Invulnrability
+    "Invulnrability"
+END
+
+MSNSTR:RDS:PR:Name:PsiCorpsTrooper
+    "Psi Corps Trooper"
+END
+
+MSNSTR:RDS:PR:Name:IronCurtainDevice
+    "Iron Curtain Device"
+END
+
+MSNSTR:RDS:PR:Name:TerrorDrone
+    "Terror Drone"
+END
+
+MSNSTR:RDS:PR:Name:KirovAirship
+    "Kirov Airship"
+END
+
+MSNSTR:RDS:PR:Name:ServicDepot
+    "Service Depot"
+END
+
+MSNSTR:RDS:PR:Name:MissileSilo
+    "Missile Silo"
+END
+
+MSNSTR:RDS:PR:Name:PsychicSensor
+    "Psychic Sensor"
+END
+
+MSNSTR:RDS:PR:Name:CloningVats
+    "Cloning Vats"
+END
+
+MSNSTR:RDS:PR:Name:Prop
+    "Prop"
+END
+
+MSNSTR:RDS:PR:Name:BlueZoneSkyA
+    "BlueZoneSkyA"
+END
+
+MSNSTR:RDS:PR:Name:PropName
+    "PropName"
+END
+
+MSNSTR:RDS:PR:Name:GRPlight04
+    "GRPlight04"
+END
+
+MSNSTR:RDS:PR:Name:AlienCrystalShield
+    "AlienCrystalShield"
+END
+
+MSNSTR:RDS:PR:Name:NodServiceDepot
+    "Nod Service Depot"
+END
+
+MSNSTR:RDS:PR:Name:Ore
+    "Ore"
+END
+
+MSNSTR:RDS:PR:Name:Gems
+    "Gems"
+END
+
+MSNSTR:RDS:PR:Name:Tiberium_Field
+    "Tiberium_Field"
+END
+
+MSNSTR:RDS:PR:Name:Tiberium_FieldBlue
+    "Tiberium_FieldBlue"
+END
+
+MSNSTR:RDS:PR:Desc:Invulnrability
+    "Vehicles and structures cannot be harmed for 30 seconds"
+END
+
+MSNSTR:RDS:PR:CobraRocketHint
+    "Hint: SAM sites can shoot down rockets from Corba artillery."
+END

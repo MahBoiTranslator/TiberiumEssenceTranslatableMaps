@@ -34,6 +34,7 @@ List of patched maps and campaigns:
 * [GDI Ayers Rock](https://www.moddb.com/mods/tiberium-essence/addons/gdi-ayers-rock)
 * [Oprah Rich](https://www.moddb.com/mods/tiberium-essence/addons/te-oprah-rich)
 * [TS GDI Mission 1: Reinforece Phoenix Base](https://cdn.discordapp.com/attachments/539769358654898190/1208850293245222912/TE_TS_GDI_1_RDS.zip)
+* [TE 2.0 Purple Revolution - For Udo Kier](https://www.moddb.com/mods/tiberium-essence/addons/te-20-purple-revolution-for-udo-kier)
 
 # Using map.str format in repository
 All strings in map.str follow this template: `<Main category>:<Mapper name>:<Campaign name>:<Map name>:<String name>`

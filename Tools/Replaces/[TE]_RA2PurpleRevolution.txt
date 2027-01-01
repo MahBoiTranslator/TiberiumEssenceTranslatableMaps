@@ -9,3 +9,24 @@ SCRIPT:Objective///MSNSTR:RDS:PR:Objective
 SCRIPT:Udo///MSNSTR:RDS:PR:Udo
 SCRIPT:Win///MSNSTR:RDS:PR:Win
 SCRIPT:Lose///MSNSTR:RDS:PR:Lose
+Invulnrability///MSNSTR:RDS:PR:Name:Invulnrability
+Vehicles and structures cannot be harmed for 30 seconds///MSNSTR:RDS:PR:Desc:Invulnrability
+Psi Corps Trooper///MSNSTR:RDS:PR:Name:PsiCorpsTrooper
+Iron Curtain Device///MSNSTR:RDS:PR:Name:IronCurtainDevice
+Terror Drone///MSNSTR:RDS:PR:Name:TerrorDrone
+Kirov Airship///MSNSTR:RDS:PR:Name:KirovAirship
+Service Depot///MSNSTR:RDS:PR:Name:ServicDepot
+Missile Silo///MSNSTR:RDS:PR:Name:MissileSilo
+Psychic Sensor///MSNSTR:RDS:PR:Name:PsychicSensor
+Cloning Vats///MSNSTR:RDS:PR:Name:CloningVats
+Prop///MSNSTR:RDS:PR:Name:Prop
+BlueZoneSkyA///MSNSTR:RDS:PR:Name:BlueZoneSkyA
+PropName///MSNSTR:RDS:PR:Name:PropName
+GRPlight04///MSNSTR:RDS:PR:Name:GRPlight04
+AlienCrystalShield///MSNSTR:RDS:PR:Name:AlienCrystalShield
+Nod Service Depot///MSNSTR:RDS:PR:Name:NodServiceDepot
+Ore///MSNSTR:RDS:PR:Name:Ore
+Gems///MSNSTR:RDS:PR:Name:Gems
+Tiberium_Field///MSNSTR:RDS:PR:Name:Tiberium_Field
+Tiberium_FieldBlue///MSNSTR:RDS:PR:Name:Tiberium_FieldBlue
+Purple Revolution (For Udo Kier)///[TE] Purple Revolution (For Udo Kier)
